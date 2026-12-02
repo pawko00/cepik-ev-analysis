@@ -20,10 +20,9 @@
 --
 -- Requires: cepik.v_passenger_cars (load_postgres.py)
 -- =====================================================================================
-
 CREATE SCHEMA IF NOT EXISTS dw;
 
-DROP TABLE IF EXISTS dw.make_fix;
+DROP TABLE IF EXISTS dw.make_fix CASCADE;
 
 -- one row per model spelling exactly as in CEPiK; applies only where make is empty
 CREATE TABLE dw.make_fix (

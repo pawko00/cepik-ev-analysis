@@ -36,8 +36,8 @@
 CREATE SCHEMA IF NOT EXISTS dw;
 
 --- make_to_brand first, because it points to dim_make
-DROP TABLE IF EXISTS dw.make_to_brand;
-DROP TABLE IF EXISTS dw.dim_make;
+DROP TABLE IF EXISTS dw.make_to_brand CASCADE;
+DROP TABLE IF EXISTS dw.dim_make CASCADE;
 
 CREATE TABLE dw.dim_make (
 	brand text PRIMARY KEY,
